@@ -1,7 +1,7 @@
-## 🌱 I'm currently working on
+### 🌱 I'm currently working on
 Building data science projects end-to-end, mostly around ML pipelines and getting models out of notebooks and into production.
 
-## 👯 I'm looking to collaborate on
+### 👯 I'm looking to collaborate on
 ML and data science projects, especially sustainability tech. Open source is great too.
 
 ## 🤔 I'm looking for help with
