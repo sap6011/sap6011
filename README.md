@@ -4,21 +4,21 @@ Building data science projects end-to-end, mostly around ML pipelines and gettin
 ### 👯 I'm looking to collaborate on
 ML and data science projects, especially sustainability tech. Open source is great too.
 
-## 🤔 I'm looking for help with
+### 🤔 I'm looking for help with
 System design (still figuring that one out), and navigating the data science job market in Australia. Honestly, a bit of a maze.
 
-## 🌱 I'm currently learning
+### 🌱 I'm currently learning
 Spark, streaming, and cloud infra on GCP and Azure. Going deeper into ML theory when I'm not drowning in assignments.
 
-## 💬 Ask me about
+### 💬 Ask me about
 Data science, ML projects, APIs, cloud deployment, or table tennis 😄
 
-## ⚡ Fun fact
+### ⚡ Fun fact
 I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 
 ---
 
-## 🌐 Socials:
+### 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/_.sap._._6011)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saptarshi-kuila-815b2b1b4/)
 [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://www.reddit.com/user/Sap6011/)
@@ -27,7 +27,7 @@ I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 
 ---
 
-## 💻 Tech Stack:
+### 💻 Tech Stack:
 
 **Languages & Scripting**
 
@@ -43,7 +43,7 @@ I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 
 **Big Data & Streaming**
