@@ -1,20 +1,41 @@
-### 🌱 I'm currently working on
-Building data science projects end-to-end, mostly around ML pipelines and getting models out of notebooks and into production.
+# Hey, I'm Saptarshi 👋
 
-### 👯 I'm looking to collaborate on
-ML and data science projects, especially sustainability tech. Open source is great too.
+Master of Data Science student at Monash University, Melbourne. Before this I spent 2.5 years at PwC India building intelligent automation solutions (RPA, process intelligence, SAP Signavio, ServiceNow). These days I build LLM systems end to end: RAG pipelines, multi-agent architectures, and the eval harnesses that keep them honest.
 
-### 🤔 I'm looking for help with
-System design (still figuring that one out), and navigating the data science job market in Australia. Honestly, a bit of a maze.
+📫 Open to data science and AI engineering internship opportunities in Australia.
 
-### 🌱 I'm currently learning
-Spark, streaming, and cloud infra on GCP and Azure. Going deeper into ML theory when I'm not drowning in assignments.
+### 🔭 Featured projects
+
+- **[rag-pilot](https://github.com/sap6011/rag-pilot)**: local-first RAG over my own coursework notes. Ollama + Llama 3.2 3B, ChromaDB, sentence-transformers, served via FastAPI, with a built-in eval harness so every change gets measured against the same test set.
+- **[BankGuard](https://github.com/sap6011/BankGuard)**: multi-agent fraud detection built on LangGraph and AWS Bedrock, with Semantic Kernel and Hugging Face in the mix. Designed with security in mind: untrusted tool output is quarantined in a dedicated state field to blunt prompt injection.
+- **CloudEco**: wildlife detection API (FastAPI + YOLOv8n + Redis caching) deployed on a manually configured kubeadm Kubernetes cluster across 3 GCP VMs, load tested with Locust.
+
+Also on the shelf: a search recommendation engine (TF-IDF + CTR + recency scoring, evaluated with NDCG@K), a BiLSTM tweet emotion classifier, and SolarRisk, an ARIMA-based satellite collision risk framework.
+
+### 🧪 How I build
+
+Ship a working baseline first. Change one thing at a time. Re-run the same eval set. Log every experiment with hypothesis, before/after numbers, verdict, and commit hash. No vibe coding!
+
+### 🌍 Open source
+
+Contributions across several Python projects: an SMTP email destination feature for **drt**, Starlette integration and caching improvements for **wireup**, data cleanup tooling with a full pytest suite for **PDSNO**, and a lunar cycle neuron for **meeko-nerve-center**.
+
+### 🌱 Currently deep in
+
+- LLM evaluation: RAGAS-style metrics, LLM-as-judge, agent trajectory evals, red-teaming
+- Multi-agent system security: prompt injection, memory poisoning, and why tool output is data, not instructions
+- Fresh off Kaggle's 5-Day AI Agents Intensive with Google (ADK, MCP)
+- Spark, streaming, and cloud infrastructure on GCP
+
+### 👯 Looking to collaborate on
+
+ML, AI engineering, and data science projects. Sustainability tech is a favourite. Open source always welcome.
 
 ### 💬 Ask me about
-Data science, ML projects, APIs, cloud deployment, or table tennis 😄
 
-### ⚡ Fun fact
-I used to play table tennis professionally. Now I smash bugs instead 🏓💻
+RAG, agents, evals, Kubernetes, FastAPI, cloud deployment, or distributed systems.
+
+
 
 ---
 
@@ -36,22 +57,13 @@ I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 
-**Cloud & DevOps**
+**AI & LLM Systems**
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
-**Big Data & Streaming**
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5A67D8?style=for-the-badge)
 
 **ML & Data Science**
 
@@ -65,6 +77,25 @@ I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+![Pulumi](https://img.shields.io/badge/pulumi-%238A3391.svg?style=for-the-badge&logo=pulumi&logoColor=white)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+
+**Big Data & Streaming**
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white)
 
 **Databases**
 
@@ -81,26 +112,7 @@ I used to play table tennis professionally. Now I smash bugs instead 🏓💻
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-![WireGuard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
-![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white)
-![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-
-**Design**
-
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-
-**Gaming**
-
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black)
-![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
-![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 
 ---
 
