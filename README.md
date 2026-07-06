@@ -7,8 +7,8 @@ Master of Data Science student at Monash University, Melbourne. Before this I sp
 ### 🔭 Featured projects
 
 - **[rag-pilot](https://github.com/sap6011/rag-pilot)**: local-first RAG over my own coursework notes. Ollama + Llama 3.2 3B, ChromaDB, sentence-transformers, served via FastAPI, with a built-in eval harness so every change gets measured against the same test set.
-- **[BankGuard](https://github.com/sap6011/BankGuard)**: multi-agent fraud detection built on LangGraph and AWS Bedrock, with Semantic Kernel and Hugging Face in the mix. Designed with security in mind: untrusted tool output is quarantined in a dedicated state field to blunt prompt injection.
-- **CloudEco**: wildlife detection API (FastAPI + YOLOv8n + Redis caching) deployed on a manually configured kubeadm Kubernetes cluster across 3 GCP VMs, load tested with Locust.
+- **[BankGuard](https://github.com/sap6011/bank-guard)**: multi-agent fraud detection built on LangGraph and AWS Bedrock, with Semantic Kernel and Hugging Face in the mix. Designed with security in mind: untrusted tool output is quarantined in a dedicated state field to blunt prompt injection.
+- **[CloudEco](https://github.com/sap6011/aussie-ecolens)**: wildlife detection API (FastAPI + YOLOv8n + Redis caching) deployed on a manually configured kubeadm Kubernetes cluster across 3 GCP VMs, load tested with Locust.
 
 Also on the shelf: a search recommendation engine (TF-IDF + CTR + recency scoring, evaluated with NDCG@K), a BiLSTM tweet emotion classifier, and SolarRisk, an ARIMA-based satellite collision risk framework.
 
