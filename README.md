@@ -2,7 +2,7 @@
 
 Master of Data Science student at Monash University, Melbourne. Before this I spent 2.5 years at PwC India building intelligent automation solutions (RPA, process intelligence, SAP Signavio, ServiceNow). These days I build LLM systems end to end: RAG pipelines, multi-agent architectures, and the eval harnesses that keep them honest.
 
-📫 Open to data science and AI engineering internship opportunities in Australia.
+📫 Open to DS/ML/AI opportunities in Australia.
 
 ### 🔭 Featured projects
 
