@@ -373,7 +373,7 @@ def projects_card(snap, projects) -> str:
         s.append(f'<circle cx="86" cy="{y - 4.5}" r="6" fill="{color}"/>')
         s.append(line(102, y, [(clip(r["name"], 30) + "/", T["blue"], True)]))
         if r["description"]:
-            s.append(f'<text x="378" y="{y}" font-size="13" fill="{T["muted"]}">{esc(clip(r["description"], 50))}</text>')
+            s.append(f'<text x="378" y="{y}" font-size="13" fill="{T["muted"]}">{esc(clip(r["description"].split(". ")[0], 50))}</text>')
         s.append(f'<text x="{WIDTH - 28}" y="{y}" text-anchor="end" font-size="13" fill="{T["green"]}">★ {r["stars"]}</text>')
         if i < len(projects) - 1:
             s.append(f'<line x1="28" y1="{y + 16}" x2="{WIDTH - 28}" y2="{y + 16}" stroke="{T["rule"]}"/>')
@@ -396,7 +396,7 @@ def languages_card(snap, langs, n: int) -> str:
         s.append(line(52, y, [(l["name"], T["title"], True)]))
         s.append(f'<rect x="{bx}" y="{y - 11}" width="{bw}" height="12" rx="6" fill="{T["rule"]}"/>')
         s.append(f'<rect x="{bx}" y="{y - 11}" width="{max(8, bw * pct / 100):.1f}" height="12" rx="6" fill="{l["color"]}"/>')
-        s.append(f'<text x="{WIDTH - 28}" y="{y}" text-anchor="end" font-size="13" fill="{T["muted"]}">{label}</text>')
+        s.append(f'<text x="{WIDTH - 28}" y="{y}" text-anchor="end" font-size="13" fill="{T["muted"]}">{esc(label)}</text>')
     if not langs:
         s.append(f'<text x="28" y="{start}" fill="{T["muted"]}">no language data yet</text>')
     s.append("</svg>")
