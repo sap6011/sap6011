@@ -10,6 +10,7 @@
 
 <p align="center">
 <!-- PROJECT_LINKS:START -->
+<a href="https://github.com/sap6011/bank-guard">bank-guard</a> · <a href="https://github.com/sap6011/rag-pilot">rag-pilot</a> · <a href="https://github.com/sap6011/aussie-ecolens">aussie-ecolens</a> · <a href="https://github.com/sap6011/cloud-eco">cloud-eco</a> · <a href="https://github.com/sap6011/sap6011.github.io">sap6011.github.io</a>
 <!-- PROJECT_LINKS:END -->
 </p>
 
