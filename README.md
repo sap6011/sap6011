@@ -8,7 +8,7 @@
   <a href="https://sap6011.github.io"><img src="https://img.shields.io/badge/Portfolio-sap6011.github.io-58a6ff?style=for-the-badge&labelColor=161b22" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/saptarshi-kuila-815b2b1b4/"><img src="https://img.shields.io/badge/LinkedIn-Saptarshi%20Kuila-0a66c2?style=for-the-badge&labelColor=161b22" alt="LinkedIn"></a>
   <a href="mailto:kuilasap6011@gmail.com"><img src="https://img.shields.io/badge/Email-kuilasap6011%40gmail.com-bc8cff?style=for-the-badge&labelColor=161b22" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-DS%20%26%20AI%20internships-3fb950?style=for-the-badge&labelColor=161b22" alt="Open to DS and AI internships">
+  <img src="https://img.shields.io/badge/Open%20to-DS%20%26%20AI%20opportunities-3fb950?style=for-the-badge&labelColor=161b22" alt="Open to DS and AI opportunities">
 </p>
 
 <h3 align="center">Selected work</h3>
