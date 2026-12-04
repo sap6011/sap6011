@@ -2,18 +2,105 @@
   "username": "sap6011",
   "name": "Saptarshi Kuila",
   "role": "Data Science & ML Engineering",
-  "host": "Monash University (MDS)",
+  "host": "Monash University · MDS · WAM 86",
   "location": "",
-  "contacts": [
-    ["GitHub", "github.com/sap6011"],
-    ["LinkedIn", "linkedin.com/in/saptarshi-kuila-815b2b1b4"],
-    ["Website", "sap6011.github.io"]
+  "stack_line": "Python · PyTorch · LangGraph · FastAPI · K8s",
+  "taglines": [
+    "RAG systems, end to end",
+    "multi-agent LLM architectures",
+    "evals that keep them honest"
   ],
-  "projects": [],
-  "max_projects": 6,
-  "exclude_languages": ["Jupyter Notebook", "Inno Setup"],
-  "max_languages": 5,
-  "heatmap_weeks": 26,
-  "ascii_art": "avatar",
-  "ascii_text": []
+  "now": [
+    ["Thesis", "Memory tiering for multi-agent LLMs"],
+    ["Status", "Open to DS & AI engineering internships"],
+    ["Previously", "2.5 yrs PwC India · analytics, process mining"]
+  ],
+
+  "projects": [
+    {
+      "repo": "bank-guard",
+      "title": "BankGuard",
+      "tagline": "Anti-money-laundering detection, deployed",
+      "accent": "blue",
+      "description": "Scores bank transfers for laundering risk. A small sequence transformer, trained from scratch and picked from 8 model families under rules fixed in advance, serves via FastAPI on Cloud Run behind a live demo. LangGraph investigation agents are next.",
+      "tags": ["PyTorch", "FastAPI", "Cloud Run", "React", "LangGraph"],
+      "visual": {
+        "type": "bars",
+        "title": "Test PR-AUC · IBM AML, time split",
+        "format": "{:.3f}",
+        "bars": [
+          ["Transformer", 0.339, true],
+          ["TabPFN", 0.215, false],
+          ["LightGBM", 0.131, false],
+          ["Random", 0.001, false]
+        ],
+        "stats": [["45.6%", "recall @ 0.1% FPR"], ["78.6%", "recall @ 1% FPR"]]
+      }
+    },
+    {
+      "repo": "rag-pilot",
+      "title": "rag-pilot",
+      "tagline": "RAG built from scratch, judged by evals",
+      "accent": "green",
+      "description": "RAG over my coursework notes, written in raw Python before touching a framework. Every change is scored on the same 21-question eval set; captioning diagram-heavy pages with a vision model took them from 7% to 93% keyword coverage.",
+      "tags": ["Python", "Ollama", "Llama 3.2", "ChromaDB", "FastAPI"],
+      "visual": {
+        "type": "bars",
+        "title": "Keyword coverage · image-heavy questions",
+        "format": "{:.0f}%",
+        "bars": [
+          ["Text only", 7, false],
+          ["+ VLM captions", 93, true]
+        ],
+        "stats": [["100%", "Recall@5"], ["0.853", "MRR"], ["21", "eval questions"]]
+      }
+    },
+    {
+      "repo": "aussie-ecolens",
+      "title": "Aussie EcoLens",
+      "tagline": "Multi-cloud wildlife detection on AWS + GCP",
+      "accent": "orange",
+      "description": "Upload a photo or video of Australian wildlife; MegaDetector finds the animals and SpeciesNet names the species. Team of four at Monash. I owned auth, IAM, storage, the cross-cloud JWT service on Cloud Run and the deployment.",
+      "tags": ["Lambda", "Cognito", "DynamoDB", "Cloud Run", "IAM"],
+      "visual": {"type": "ecolens"}
+    },
+    {
+      "repo": "cloud-eco",
+      "title": "CloudEco",
+      "tagline": "Autoscaling computer-vision API on Kubernetes",
+      "accent": "purple",
+      "description": "YOLOv8 wildlife detection behind FastAPI and a Redis cache, on a kubeadm cluster across 3 GCP VMs that one Ansible playbook builds from scratch. Load-tested with Locust from 1 to 8 pods: 700+ req/s, capped by the load generator, not the app.",
+      "tags": ["Kubernetes", "Ansible", "Redis", "YOLOv8", "Locust"],
+      "visual": {
+        "type": "pods",
+        "stats": [["700+", "req/s sustained"], ["<500 ms", "avg @ 1 pod"], ["1", "Ansible playbook"]]
+      }
+    }
+  ],
+
+  "how_i_build": {
+    "steps": ["ship a baseline", "change one thing", "re-run the same eval", "log the verdict"],
+    "detail": "Every experiment logged with hypothesis, before and after numbers, verdict and commit hash.",
+    "motto": "No vibes-based engineering."
+  },
+
+  "stack": [
+    ["core", ["Python", "R", "SQL", "Bash"]],
+    ["ml_ds", ["PyTorch", "TensorFlow", "scikit-learn", "pandas", "NumPy", "OpenCV"]],
+    ["llm_agents", ["LangChain", "LangGraph", "Ollama", "Hugging Face", "ChromaDB", "Semantic Kernel"]],
+    ["serving", ["FastAPI", "Docker", "Kubernetes", "Nginx"]],
+    ["cloud", ["GCP", "AWS", "Azure", "Oracle Cloud"]],
+    ["data", ["Spark", "Kafka", "Hadoop", "Snowflake", "Postgres", "MongoDB", "Redis"]],
+    ["tools", ["Locust", "Postman", "Power BI", "Git"]]
+  ],
+
+  "open_source": [
+    ["drt", "SMTP email destination"],
+    ["wireup", "Starlette integration and caching"],
+    ["PDSNO", "data cleanup tooling with pytest coverage"],
+    ["meeko-nerve-center", "lunar cycle neuron"],
+    ["opendraft", "contributing now"]
+  ],
+
+  "heatmap_weeks": 26
 }
