@@ -1,0 +1,19 @@
+{
+  "username": "sap6011",
+  "name": "Saptarshi Kuila",
+  "role": "Data Science & ML Engineering",
+  "host": "Monash University (MDS)",
+  "location": "",
+  "contacts": [
+    ["GitHub", "github.com/sap6011"],
+    ["LinkedIn", "linkedin.com/in/saptarshi-kuila-815b2b1b4"],
+    ["Website", "sap6011.github.io"]
+  ],
+  "projects": [],
+  "max_projects": 6,
+  "exclude_languages": ["Jupyter Notebook"],
+  "max_languages": 5,
+  "heatmap_weeks": 26,
+  "ascii_art": "avatar",
+  "ascii_text": []
+}
