@@ -11,7 +11,7 @@
   ],
   "projects": [],
   "max_projects": 6,
-  "exclude_languages": ["Jupyter Notebook"],
+  "exclude_languages": ["Jupyter Notebook", "Inno Setup"],
   "max_languages": 5,
   "heatmap_weeks": 26,
   "ascii_art": "avatar",
