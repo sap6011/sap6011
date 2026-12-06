@@ -85,9 +85,9 @@
   },
 
   "stack": [
-    ["core", ["Python", "R", "SQL", "Bash"]],
+    ["core", ["Python", "R", "SQL"]],
     ["ml_ds", ["PyTorch", "TensorFlow", "scikit-learn", "pandas", "NumPy", "OpenCV"]],
-    ["llm_agents", ["LangChain", "LangGraph", "Ollama", "Hugging Face", "ChromaDB", "Semantic Kernel"]],
+    ["ai", ["LangChain", "LangGraph", "Ollama", "Hugging Face", "ChromaDB", "Semantic Kernel"]],
     ["serving", ["FastAPI", "Docker", "Kubernetes", "Nginx"]],
     ["cloud", ["GCP", "AWS", "Azure", "Oracle Cloud"]],
     ["data", ["Spark", "Kafka", "Hadoop", "Snowflake", "Postgres", "MongoDB", "Redis"]],
