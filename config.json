@@ -23,7 +23,7 @@
       "tagline": "Anti-money-laundering detection, deployed",
       "accent": "blue",
       "description": "Scores bank transfers for laundering risk. A small sequence transformer, trained from scratch and picked from 8 model families under rules fixed in advance, serves via FastAPI on Cloud Run behind a live demo. LangGraph investigation agents are next.",
-      "tags": ["PyTorch", "FastAPI", "Cloud Run", "React", "LangGraph"],
+      "tags": ["PyTorch", "FastAPI", "Cloud Run", "LangGraph"],
       "visual": {
         "type": "bars",
         "title": "Test PR-AUC · IBM AML, time split",
